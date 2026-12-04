@@ -1549,40 +1549,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     </div>
   </div>
 
-  <!-- MODAL 3: PWA Install Guide & Bundle Download -->
-  <div id="modalPwaGuide" class="fixed inset-0 z-50 items-center justify-center p-4 bg-black/70 backdrop-blur-sm flex">
-    <div class="glass-panel rounded-3xl max-w-lg w-full p-6 border border-white/15 space-y-4 max-h-[90vh] overflow-y-auto">
-      <div class="flex items-center justify-between">
-        <h3 class="text-lg font-bold text-white">ติดตั้งเป็นแอป (PWA) &amp; รับแจ้งเตือน</h3>
-        <button onclick="closeModal('modalPwaGuide')" class="p-2 rounded-xl hover:bg-white/10 text-slate-400 hover:text-white">✕</button>
-      </div>
-
-      <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
-        <div class="p-3.5 rounded-2xl bg-sky-500/10 border border-sky-400/25">
-          <div class="font-semibold text-sky-300 mb-1">📱 สำหรับ Android / Chrome / Edge (คอมพิวเตอร์)</div>
-          <p>กดที่ปุ่มเมนู <span class="text-white font-medium">⋮ (จุดสามจุด)</span> มุมขวาบนของเบราว์เซอร์ แล้วเลือก <span class="text-white font-medium">"ติดตั้งแอป" (Install App)</span> หรือ <span class="text-white font-medium">"เพิ่มลงในหน้าจอหลัก"</span> แอปจะถูกติดตั้งลงเครื่องและแจ้งเตือนเด้งเหมือนแอปแชท</p>
-        </div>
-
-        <div class="p-3.5 rounded-2xl bg-indigo-500/10 border border-indigo-400/25">
-          <div class="font-semibold text-indigo-300 mb-1">🍎 สำหรับ iPhone / iPad (Safari)</div>
-          <p>เปิดเว็บนี้ผ่าน <span class="text-white font-medium">Safari</span> กดปุ่ม <span class="text-white font-medium">แชร์ (Share)</span> ด้านล่าง แล้วเลือก <span class="text-white font-medium">"เพิ่มไปยังหน้าจอโฮม" (Add to Home Screen)</span> จากนั้นเปิดแอปจากหน้าจอโฮมแล้วกดปุ่ม "เปิดแจ้งเตือนเด้ง"</p>
-        </div>
-
-        <div id="pwaInstallPromptBox" class="hidden pt-1">
-          <button onclick="triggerNativeInstall()" class="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-semibold text-xs shadow-lg shadow-emerald-500/25">
-            ติดตั้งแอปลงเครื่องทันที (Install App)
-          </button>
-        </div>
-
-        <div class="pt-2 border-t border-white/10">
-          <div class="font-semibold text-slate-200 mb-1.5">💾 ดาวน์โหลดไฟล์โค้ดไปโฮสต์ส่วนตัว</div>
-          <p class="text-slate-400 mb-2.5">คุณสามารถดาวน์โหลดไฟล์เว็บแอปฉบับสมบูรณ์นี้ไปเปิดใช้งานหรืออัปโหลดขึ้น GitHub Pages / Vercel ได้ทันที</p>
-          <button onclick="downloadStandaloneHtml()" class="w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-medium text-xs transition flex items-center justify-center gap-2">
-            <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
-            </svg>
-            ดาวน์โหลดไฟล์ Smart_Timetable_M5_11.html
-          </button>
+ 
         </div>
       </div>
     </div>
